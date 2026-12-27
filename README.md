@@ -1,6 +1,6 @@
 # 어인섬: 수면까지 700
 
-**[내려받기 페이지](https://bixby0408.github.io/eoinseom-700/)** · **[윈도우용 설치 파일](https://github.com/bixby0408/eoinseom-700/releases/latest/download/Eoinseom700-Setup.exe)**
+## [게임 내려받기 (Windows)](https://github.com/bixby0408/eoinseom-700/releases/latest/download/Eoinseom700-Setup.exe)
 
 ![어인섬: 수면까지 700](cover.jpg)
 
